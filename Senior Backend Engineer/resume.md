@@ -3,7 +3,7 @@
 **Location:** 福州
 **Phone:** 15960063628
 **Email:** 27588068@qq.com
-**GitHub:** [github.com/johndoe](https://github.com/leo4wind)
+**GitHub:** [github.com/leo4wind](https://github.com/leo4wind)
 
 ## 个人简介
 
