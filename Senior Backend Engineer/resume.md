@@ -1,85 +1,75 @@
-# James Smith
+# 李存东
 
-**Location:** San Francisco, CA
-**Phone:** (555) 123-4567
-**Email:** john.doe@example.com
-**LinkedIn:** [linkedin.com/in/johndoe](https://linkedin.com/in/johndoe)
-**GitHub:** [github.com/johndoe](https://github.com/johndoe)
+**Location:** 福州
+**Phone:** 15960063628
+**Email:** 27588068@qq.com
+**GitHub:** [github.com/johndoe](https://github.com/leo4wind)
 
-## Summary
+## 个人简介
 
-Seasoned Backend Engineer with over 10 years of experience in designing, developing, and maintaining robust and scalable backend systems. Proficient in various programming languages and frameworks with a strong focus on performance, security, and reliability. Adept at collaborating with cross-functional teams to deliver high-quality software solutions.
+资深全栈研发工程师，拥有5年软件开发经验和2年研发管理经验，聚焦于企业级SaaS系统、进销存及金融平台的后端架构与高并发场景优化。精通Java生态体系（Spring Boot/Cloud）、多租户架构设计及支付/会员/进销存、微信等核心业务模块。具备从0到1主导复杂系统落地的能力，擅长技术规划、跨模块协同、性能调优与团队能力建设。注重工程规范、系统安全与数据一致性，致力于打造稳定、可扩展、易维护的高质量软件产品。
 
-## Skills
+## 技能
 
-- **Programming Languages:** Python, Java, Go, Ruby
-- **Frameworks:** Django, Spring Boot, Flask, Ruby on Rails
-- **Databases:** PostgreSQL, MySQL, MongoDB, Redis
-- **DevOps:** Docker, Kubernetes, Jenkins, AWS, GCP
-- **Tools:** Git, Terraform, Ansible, Prometheus, Grafana
-- **Methodologies:** Agile, Scrum, TDD, CI/CD
+**编程语言**：Java, Python, Go, JavaScript, Shell  
+**后端框架**：Spring Boot, Spring Cloud, MyBatis, Django, Flask  
+**前端技术**：Vue.js, Ant Design, iView, UniApp, 微信小程序  
+**数据库**：MySQL, PostgreSQL, Redis, MongoDB  
+**中间件与工具**：RabbitMQ, Kafka, Elasticsearch, Nacos, Prometheus, Grafana  
+**DevOps & 云原生**：Docker, Kubernetes (K8s), Jenkins, Git, SVN, 蓝鲸平台  
+**方法论**：微服务架构、RBAC权限模型、DDD、TDD、CI/CD、Agile/Scrum  
+**其他**：UML建模、系统安全（三级等保）、AI工具应用、英语六级（熟练阅读技术文档）
 
-## Professional Experience
+## 工作经历
 
-### Senior Backend Engineer
-**TechCorp Inc.** – San Francisco, CA
-*January 2018 – Present*
+### 研发主管
+**福建华软智通科技有限公司**  
+*2024.6 – 至今*
 
-1. Architected and developed scalable microservices using Python and Go, reducing system downtime by 30%.
-1. Led a team of 5 engineers to migrate legacy monolithic applications to microservices, improving deployment speed by 40%.
-1. Implemented CI/CD pipelines using Jenkins and Docker, reducing release times from weeks to days.
-1. Enhanced database performance by optimizing queries and implementing caching strategies, resulting in a 50% increase in response times.
-1. Collaborated with front-end developers and product managers to define API specifications and ensure seamless integration.
+- 主导全量功能模块（进销存、会员、支付、电子商城、多租户、微信生态）的研发任务拆解与分阶段计划制定，明确里程碑与交付标准，合理调配前后端、测试及移动端资源，保障跨模块数据联动（如订单-库存同步、会员-权益闭环）顺畅。  
+- 全程监控核心指标：进销存准确性、支付闭环性、多租户隔离安全性、小程序交互稳定性；通过每日站会+周度复盘机制，快速响应并解决数据延迟、回调异常、终端不一致等问题，确保项目按时高质量交付。  
+- 建立适配多租户SaaS系统的研发规范，制定编码标准、权限管控与版本管理流程；主导核心模块代码评审与多场景压测（高并发订单、支付回滚、数据隔离），将系统缺陷率控制在极低水平。  
+- 精细化管理需求变更（如新增支付渠道、会员权益升级、报表维度扩展），建立分级评估机制，动态调整研发计划与测试方案，确保业务逻辑闭环与系统稳定性。  
+- 负责整体架构设计、技术选型（Spring Boot + Vue + iView 技术栈）及核心文档输出（《需求规格说明书》《系统架构说明书》）；组织关键技术攻坚，优化性能瓶颈，解决线上故障。  
+- 搭建梯队化研发团队，制定成员成长计划，组织技术分享与代码复盘；完善CI/CD流程（Git + Jenkins）与全生命周期文档体系（设计文档、用户手册、测试报告等）。
 
-### Backend Engineer
-**InnovateX Solutions** – San Jose, CA
-*June 2013 – December 2017*
+### Java中级开发工程师  
+**福州无比欢信息科技有限公司**  
+*2020.8 – 2024.5*  
+- 基于RBAC模型构建SaaS平台权限体系，结合AOP与位运算实现高效数据权限控制，避免字段膨胀，提升扩展性。  
+- 风控模块采用策略模式+责任链模式实现黑白名单与企业评分逻辑；出函模块通过策略模式支持多服务商动态切换与故障转移。  
+- 优化数据统计模块SQL性能，接口响应时间降低10倍；定位并修复生产环境OOM问题。  
+- 利用Redis实现缓存、分布式锁、限流、防重及延迟队列；完成SaaS应用/文件/数据迁移方案。  
+- 改造代码生成脚手架（模板引擎+编译期生成），提升开发效率，实现低代码效果；编写UML图（时序图、ER图）降低协作成本。  
+- 参与三级等保建设，配合运维搭建K8s+蓝鲸监控体系（Prometheus），优化日志结构提升系统可观测性。
 
-1. Developed RESTful APIs and backend services using Java and Spring Boot, supporting high-traffic applications with millions of users.
-1. Implemented security best practices and data protection measures, leading to a 20% reduction in security incidents.
-1. Worked closely with DevOps teams to deploy applications on AWS, ensuring high availability and scalability.
-1. Conducted code reviews and mentored junior developers, fostering a culture of continuous improvement and learning.
-1. Participated in Agile ceremonies and contributed to sprint planning, ensuring timely delivery of features and bug fixes.
+### Java初级开发工程师  
+**中电福富信息科技有限公司**  
+*2019.3 – 2020.8*  
+**边缘盒子计算管理平台（Spring Boot）**  
+- 使用CompletableFuture提升设备管理异步性能；基于Spring Security实现菜单/按钮级权限控制。  
+- 采用WebSocket实现实时推送，优化客户端遍历效率；通过分批处理解决大文件读写内存溢出问题。  
+- 基于JWT统一多端登录鉴权，获公司内部创新项目奖。  
 
-### Junior Backend Engineer
-**CodeMasters LLC** – Mountain View, CA
-*July 2010 – May 2013*
+**明厨亮灶系统（Spring Cloud）**  
+- 整合FastDFS+Nginx构建高可用文件服务；通过Spring Cache + Redis加速高频接口。  
+- 使用RabbitMQ解耦微服务；Swagger辅助接口联调；SQL调优提升报表性能。  
 
-1. Assisted in the development and maintenance of backend systems using Ruby on Rails.
-1. Wrote unit and integration tests to ensure code quality and reliability.
-1. Collaborated with front-end developers to integrate user-facing elements with server-side logic.
-1. Monitored application performance and implemented optimizations to improve efficiency.
-1. Researched and implemented new technologies to improve development workflows and application performance.
+**区域精准防控平台（Spring Cloud）**  
+- 通过RestTemplate对接多品牌设备SDK，实现告警、黑名单、比对等功能；  
+- 使用Feign + Hystrix保障服务间通信稳定性，实现线程隔离与降级。
 
-## Education
+### 设计工程师  
+**福建省林业勘察设计院 – 福州，福建**  
+*2012.1 – 2018.8*  
+- 负责农业、林业及水利工程设计，参与120+项目，含行业标准修编与生态恢复工程。  
+- 熟练使用CAD、GIS及办公软件；担任所长助理，统筹员工管理与招投标工作。
 
-**Bachelor of Science in Computer Science**
-Stanford University – Stanford, CA
-*Graduated: June 2010*
+## Education  
+**中药学 学士**  
+沈阳药科大学 – 沈阳，辽宁  
+*2006.9 – 2010.10*
 
-## Certifications
-
-1. AWS Certified Solutions Architect
-1. Certified Kubernetes Administrator (CKA)
-1. Oracle Certified Professional, Java SE Programmer
-
-## Projects
-
-### Real-Time Analytics Platform
-1. Designed and implemented a real-time analytics platform using Python, Kafka, and PostgreSQL, enabling users to visualize data with minimal latency.
-
-### E-commerce Microservices Architecture
-1. Led the development of a microservices architecture for an e-commerce platform using Go and Docker, enhancing system flexibility and scalability.
-
-### Automated Deployment Pipeline
-1. Developed an automated deployment pipeline using Jenkins and Ansible, reducing manual deployment efforts by 70%.
-
-## Open Source Contributions
-
-1. Contributed to the Django project by fixing bugs and adding new features, improving overall stability and functionality.
-1. Maintained an open-source library for API authentication in Go, which is used by multiple projects worldwide.
-
-## Languages
-
-1. **English:** Native
-1. **Spanish:** Intermediate
+## 证书  
+- 大学英语六级（CET-6）  
+- 信息系统安全等级保护（三级等保）参与认证
