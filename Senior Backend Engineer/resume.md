@@ -13,12 +13,12 @@
 
 **编程语言**：Java, Python, Go, JavaScript, Shell  
 **后端框架**：Spring Boot, Spring Cloud, MyBatis, Django, Flask  
-**前端技术**：Vue.js, Ant Design, iView, UniApp, 微信小程序  
-**数据库**：MySQL, PostgreSQL, Redis, MongoDB  
-**中间件与工具**：RabbitMQ, Kafka, Elasticsearch, Nacos, Prometheus, Grafana  
-**DevOps & 云原生**：Docker, Kubernetes (K8s), Jenkins, Git, SVN, 蓝鲸平台  
+**前端技术**：Vue.js, Ant Design, iView, UniApp, 微信小程序，Element ，Vant  
+**数据库**：MySQL, PostgreSQL, Redis, MongoDB
+**中间件与工具**：RabbitMQ, Kafka, Elasticsearch, Nacos, Prometheus, Grafana，k6 负载测试 / 容量评估 ，nginx ，无头浏览器自动化
+**DevOps & 云原生**：Docker, Kubernetes (K8s), Jenkins, Git, SVN, 蓝鲸平台 ，自动化发布回滚，各类应用上架 
 **方法论**：微服务架构、RBAC权限模型、DDD、TDD、CI/CD、Agile/Scrum  
-**其他**：UML建模、系统安全（三级等保）、AI工具应用、英语六级（熟练阅读技术文档）
+**其他**：AI 工程化（AGENTS.md + Agent Skill + Spec 驱动），医疗信息化业务域，ERP业务域，SQL 调优 / 执行计划分析， Spec 驱动开发，UML建模、系统安全（三级等保）、 、英语六级（熟练阅读技术文档）
 
 ## 工作经历
 
